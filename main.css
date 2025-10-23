@@ -1,0 +1,379 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+.red-hat-display{
+  font-family: "Red Hat Display", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+body{
+    font-family: "Red Hat Display", sans-serif;
+    background-color: white;
+}
+
+/* *{
+    padding: 0px 0px;
+    margin: auto 0 auto 0;
+} */
+
+.continer{
+    width: 1580px;
+    margin: 0 auto;
+    padding: 0 10px;
+    /* border: 2px solid black; */
+
+}
+
+.main{
+    width: 1487px;
+    height: 719px;
+    /* display: flex; */
+    /* border: 2px solid black; */
+    margin-top: 100px;
+    margin-left: 0px;margin-bottom: 120px;
+}
+
+.nav_ul{
+    width: 1218px;
+    height: 55px;
+    display: flex;
+    margin-left: 200px;
+    margin-top: 0;
+    list-style-type: none;
+    /* gap: 30px; */
+    /* border: 2px solid black; */
+}
+
+.nav_li_icon{
+width: 38px;
+height: 38px;
+font-family: Mulish;
+font-weight: 700;
+font-size: 28px;
+color: white;
+background-color: #458FF6;
+border-radius: 360px;
+text-align: center;
+margin-top: -0px;
+margin-left: -20px;
+}
+
+.nal_li_1{
+font-family: Mulish;
+font-weight: 700;
+font-size: 24px;
+margin-top: 5px;
+margin-left: 10px;
+margin-right: 500px;
+}
+
+.nal_li{
+font-family: Mulish;
+font-weight: 700;
+font-size: 18px;
+/* gap: 50px; */
+margin-top: 15px;
+margin-left: 30px;
+}
+/* .main_vector{
+    margin-top: 49px;
+} */
+.main_card{
+width: 445px;
+height: 356px;
+/* border: 2px solid black; */
+margin-left: 230px;
+
+}
+.main_card_h1{
+font-family: Mulish;
+font-weight: 700;
+font-size: 48px;
+/* margin-left: 240px; */
+margin-top: -5px;
+}
+
+.main_card_p{
+font-family: Mulish;
+font-weight: 300;
+font-size: 21px;
+color: rgba(125, 121, 135, 1);
+}
+
+.main_card_button{
+    font-family: Mulish;
+font-weight: 700;
+font-size: 18px;
+color: white;
+margin-top: 38px;
+width: 200px;
+height: 56px;
+border-radius: 55px;
+border: none;
+background-color: #458FF6;
+}
+
+.mani_df{
+    display: flex;
+}
+
+.main_img{
+width: 693px;
+height: 598px;
+top: 256px;
+margin-left: 100px;
+margin-top: -123px;
+}
+
+.ad_section{
+    width: 1675px;
+height: 1158px;
+/* border: 2px solid black; */
+margin-left: -162px;
+margin-bottom: 140px;
+}
+
+.ad_section_texts{
+    width: 952px;
+height: 177px;
+margin-left: 533px;
+/* border-radius: 5px; */
+/* border: 2px solid black; */
+margin-bottom: 100px;
+}
+
+.ad_section_h1{
+    font-family: Mulish;
+font-weight: 700;
+font-size: 36px;
+text-align: center;
+margin-top: -0px;
+}
+.ad_section_-{
+    width: 56px;
+height: 3px;
+margin-left: 448px;
+margin-bottom: 20px;
+border-radius: 5px;
+/* text-align: center; */
+}
+.ad_section_p{
+    font-family: Mulish;
+font-weight: 300;
+font-size: 18px;
+text-align: center;
+color: rgba(125, 121, 135, 1);
+}
+
+.ad_s_cards{
+width: 1120px;
+height: 745px;
+margin-left: 460px;
+background-color: #FDFEFE;
+/* border: 2px solid black; */
+}
+.ad_section_cards{
+    height: 355px;
+    display: flex;
+    /* border: 2px solid black; */
+    gap: 35px;
+margin-bottom: 33px;
+}
+
+.ad_card_1{
+    width: 350px;
+    /* border: 2px solid black; */
+    border-radius: 20px;
+    color: rgba(255, 255, 255, 1);
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.ad_card_1_img{
+    width: 92px;
+    height: 90px;
+    margin-top: 45px;
+    margin-left: 35px;
+}
+
+.ad_card_2_img{
+/* width: 62px;
+height: 85px; */
+margin-top: 55px;
+margin-left: 35px;
+}
+
+.ad_card_1_h1{
+font-family: Mulish;
+font-weight: 700;
+font-size: 24px;
+color: black;
+margin-left: 35px;
+margin-top: 30px;
+}
+
+.ad_card_1_p{
+    font-family: Mulish;
+font-weight: 300;
+font-size: 16px;
+color: rgba(125, 121, 135, 1);
+margin-left: 35px;
+margin-top: 30px;
+}
+
+.ad_section_button{
+    width: 200px;
+height: 56px;
+border-radius: 55px;
+border: 2px solid rgba(69, 143, 246, 1);
+margin-top: 76px;
+font-family: Mulish;
+color: #458FF6;
+font-weight: 700;
+font-size: 18px;
+text-align: center;
+margin-left: 510px;
+}
+
+.product_section{
+width: 1273px;
+height: 477px;
+margin-left: 220px;
+margin-bottom: 240px;
+/* border: 2px solid black; */
+display: flex;
+}
+
+.product_section_texts{
+width: 487.5px;
+height: 388px;
+/* border: 2px solid black; */
+margin-left: 134px;
+margin-top: 44px;
+}
+
+.product_s_h1{
+    font-family: Mulish;
+font-weight: 700;
+font-size: 36px;
+margin-top: 10px;
+margin-left: 10px;
+}
+.pro_s_img{
+  margin-bottom: 10px;
+margin-left: 10px;  
+height: 2.5px;
+}
+
+.product_s_p{
+    font-family: Mulish;
+font-weight: 300;
+font-size: 18px;
+color: rgba(125, 121, 135, 1);
+margin-left: 10px;
+}
+
+.pro_section_button{
+width: 200px;
+height: 56px;
+border-radius: 55px;
+border: 2px solid rgba(69, 143, 246, 1);
+margin-top: 62px;
+font-family: Mulish;
+color: #458FF6;
+font-weight: 700;
+font-size: 18px;
+text-align: center;
+/* margin-left: 510px;     */
+}
+
+.product{
+    display: flex;
+    width: 1140px;
+    height: 434px;
+    gap: 60px;
+    margin-left: 280px;
+    /* border: 2px solid black; */
+    margin-bottom: 300px;
+}
+
+.pro_text{
+    margin-top: 22px;
+}
+
+.middle_texts{
+    width: 1120px;
+    height: 425px;
+    background: linear-gradient(208.18deg, #67C3F3 9.05%, #5A98F2 76.74%);
+    border-radius: 25px;
+    margin-left: 230px;
+    margin-top: 0px;
+}
+
+.midd_h1{
+    font-family: Mulish;
+font-weight: 700;
+font-size: 36px;
+color: #fff;
+text-align: center;
+}
+
+.midd_img{
+    margin-left: 532px;
+    margin-bottom: 30px;
+}
+
+.midd_textes{
+    display: flex;
+    gap: 140px;
+}
+
+.mid_imag{
+    display: flex;
+}
+
+.mid_img{
+    margin-left: 135px;
+}
+
+.mid_h1{
+    font-family: Mulish;
+font-weight: 700;
+font-size: 22px;
+color: #fff;
+}
+
+.mid{
+    margin-left: 25px;
+    margin-top: 8px;
+}
+
+.mid_p{
+    font-family: Mulish;
+font-weight: 400;
+font-size: 18px;
+color: #fff;
+}
+
+.middd_p{
+    font-family: Mulish;
+font-weight: 400;
+font-size: 19px;
+color: #fff;
+margin-top: 20px;
+}
+
+.middle_img{
+    margin-top: 45px;
+    margin-left: 623px;
+    margin-bottom: 200px;
+}
+
+.cards{
+    margin-left: 181px;
+    margin-bottom: 160px;
+}
+
+.finally{
+    margin-left: -10px;
+    /* margin-top: 15px; */
+}
